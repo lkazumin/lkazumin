@@ -1,17 +1,30 @@
-<h1 align="center">Матвей Прохоров | LLM Developer & Data Scientist</h1>
+# Matvey Prokhorov
 
-<p align="center">
-  <a href="https://t.me/pip_install_matvey">
-    <img src="https://img.shields.io/badge/Telegram-%40pip__install__matvey-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
-  </a>
-  <a href="mailto:workhorov@gmail.com">
-    <img src="https://img.shields.io/badge/Email-workhorov%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-</p>
+**ML / LLM Engineer | Python, FastAPI, RAG, MLOps**
 
+AI student at Central University. I build production ML services, fine-tune multimodal models and develop RAG applications.
 
+## Featured Projects
 
-### Обо мне
+### [Production ML Bot Detection](https://github.com/lkazumin/production-ml-you-are-bot)
+Streaming bot-detection service with calibrated TF-IDF models, FastAPI, ONNX, NVIDIA Triton, Prometheus, Grafana and load testing.
 
-Я учусь на 3-м курсе ПМИ (**Центральный Университет**, специализация «Искусственный интеллект»). 
-Занимаюсь коммерческой разработкой асинхронных сервисов, R&D в области анализа данных и построением архитектур на базе **LLM / RAG**. 
+### [Russian VLM Fine-Tuning](https://github.com/lkazumin/VLM_VK_project)
+QLoRA fine-tuning of LLaVA-Gemma 2B for Russian visual question answering and image captioning, with benchmark evaluation and a Gradio demo.
+
+### [SIMILIS](https://github.com/lkazumin/similis)
+Multi-task computer vision pipeline for archaeological artifact attribution with group-aware validation and confidence-based text generation.
+
+### [RAG Movie Agent](https://github.com/lkazumin/rag_movie_agent)
+Telegram movie-recommendation bot using Gemini, ChromaDB, PostgreSQL and Aiogram, with semantic retrieval and user watch history.
+
+## Tech Stack
+
+**ML / AI:** Python, PyTorch, scikit-learn, Transformers, PEFT, QLoRA, LangChain, RAG  
+**Backend:** FastAPI, Aiogram, SQLAlchemy, PostgreSQL, Alembic  
+**MLOps:** Docker, ONNX, NVIDIA Triton, Prometheus, Grafana, GitHub Actions
+
+## Contacts
+
+- [Telegram](https://t.me/pip_install_matvey)
+- [Email](mailto:workhorov@gmail.com)
